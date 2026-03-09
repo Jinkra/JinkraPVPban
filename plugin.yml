@@ -1,0 +1,21 @@
+name: JinkraPVPban
+version: 1.0.6
+main: com.jinkra.pvpban.JinkraPVPbanPlugin
+api-version: '1.19'
+author: Jinkra
+description: A plugin to ban PVP by default and allow temporary enablement
+commands:
+  pvp:
+    description: Main command for PVP management
+    usage: /pvp <on|off|list|help|admin|info>
+    aliases: [pvpban]
+permissions:
+  jinkrapvpban.use:
+    description: Allows player to use basic PVP commands
+    default: true
+  jinkrapvpban.admin:
+    description: Allows player to use admin commands
+    default: op
+  jinkrapvpban.bypass:
+    description: Allows player to bypass PVP restrictions
+    default: op

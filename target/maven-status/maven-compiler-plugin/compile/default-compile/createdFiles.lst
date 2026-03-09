@@ -1,0 +1,4 @@
+com\jinkra\pvpban\DataManager.class
+com\jinkra\pvpban\PvpListener.class
+com\jinkra\pvpban\JinkraPVPbanPlugin.class
+com\jinkra\pvpban\PvpCommand.class

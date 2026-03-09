@@ -1,0 +1,82 @@
+# JinkraPVPban Configuration
+# Default PVP state for players (true = enabled by default, false = disabled by default)
+default_pvp_state: false
+
+# Enable notifications when PVP state changes
+enable_notifications: true
+
+# Admin players bypass PVP restrictions regardless of their PVP state
+admin_bypass_restriction: true
+
+# Message prefix for plugin messages
+message_prefix: "&7[&cPVP&7]"
+
+# Worlds where PVP restrictions apply (whitelist)
+# If empty, restrictions apply to all worlds except those in blacklist
+world_whitelist: []
+
+# Worlds where PVP restrictions are ignored (blacklist)
+# Ignored if whitelist is not empty
+world_blacklist: []
+
+# Messages
+messages:
+  pvp_enabled: "&aPVP已开启，其他玩家现在可以攻击你。"
+  pvp_disabled: "&cPVP已关闭，其他玩家无法攻击你。"
+  pvp_already_on: "&c你的PVP已经处于开启状态。"
+  pvp_already_off: "&c你的PVP已经处于关闭状态。"
+  list_header: "&7--- &c当前开启PVP的玩家 &7---"
+  list_player: "&a- %player%"
+  list_empty: "&c目前没有玩家开启PVP。"
+  list_footer: "&7共有 &c%count% &7名玩家开启PVP。"
+  help_message: |
+    &7--- &c[JinkraPVP]PVP指令菜单 &7---
+    &a/pvp on &7- 开启个人PVP
+    &a/pvp off &7- 关闭个人PVP
+    &a/pvp list &7- 查看开启PVP的玩家列表
+    &a/pvp help &7- 显示此帮助信息
+    &a/pvp info &7- 显示插件信息
+    &a/pvp admin &7- 管理员功能页面
+  admin_help: |
+    &7--- &c[JinkraPVP]PVP管理员命令菜单 &7---
+    &a/pvp admin reload &7- 重载配置文件
+    &a/pvp admin toggle <player> &7- 切换指定玩家的PVP状态
+    &a/pvp admin enable <player> &7- 为指定玩家启用PVP
+    &a/pvp admin disable <player> &7- 为指定玩家禁用PVP
+    &a/pvp admin list &7- 查看所有玩家的PVP状态
+    &a/pvp admin world add <world> &7- 将世界添加到白名单
+    &a/pvp admin world remove <world> &7- 从白名单移除世界
+    &a/pvp admin world blacklist add <world> &7- 将世界添加到黑名单
+    &a/pvp admin world blacklist remove <world> &7- 从黑名单移除世界
+  info_message: |
+    &7--- &c插件信息 &7---
+    &a插件名称: &fJinkra-PVP管理插件
+    &a插件ID: &fJinkraPVPban
+    &a版本: &f1.0.6
+    &a作者: &fJinkra
+    &a联系方式: &fQQ 2838812459
+    &7------------------
+  no_permission: "&c你没有权限执行此命令。"
+  player_not_found: "&c找不到该玩家。"
+  success_action: "&a操作成功！"
+  admin_reload: "&a配置文件已重载。"
+  admin_toggle_on: "&a已为玩家 &f%player% &a开启PVP。"
+  admin_toggle_off: "&a已为玩家 &f%player% &a关闭PVP。"
+  admin_enable: "&a已为玩家 &f%player% &a启用PVP。"
+  admin_disable: "&a已为玩家 &f%player% &a禁用PVP。"
+  admin_world_add: "&a已将世界 &f%world% &a添加到白名单。"
+  admin_world_remove: "&a已将世界 &f%world% &a从白名单移除。"
+  admin_world_blacklist_add: "&a已将世界 &f%world% &a添加到黑名单。"
+  admin_world_blacklist_remove: "&a已将世界 &f%world% &a从黑名单移除。"
+  admin_list_header: "&7--- &c所有玩家PVP状态 &7---"
+  admin_list_format: "&a%player% &7- &c%state%"
+  admin_list_enabled: "开启"
+  admin_list_disabled: "关闭"
+
+# Data storage settings
+data_storage:
+  # Storage type: file or yaml (currently only yaml is supported)
+  type: yaml
+  # File storage settings
+  file:
+    filename: "pvp_data.yml"
